@@ -14,3 +14,5 @@ asi si es salto de linea
 
 Tambien saltas de linea si dejas dos espacios de blanco al final  
 esto estará en otra linea
+
+hay muchos espacios          y    entre las   palabras    tambien ,     pero el los quitaa    
