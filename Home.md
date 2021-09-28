@@ -17,6 +17,7 @@ esto estará en otra linea
 
 hay muchos espacios          y    entre las   palabras    tambien ,     pero el los quitaa    
 
+
 Lista de tareas a realizar
 * tarea 1
 * tarea 2
@@ -30,3 +31,6 @@ Esta es una lista enumerada
 
 Esta **palabra** estará en negrita porque se considera **importante**  
 Si solo se pone un asterisco lo resalta en *cursiva*
+
+
+![](https://github.com/paulamartinezperez/Mecatronica-2021-2022/blob/main/1024px-Logo_URJC.svg.png)
