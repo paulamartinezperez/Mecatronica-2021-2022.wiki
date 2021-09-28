@@ -36,3 +36,11 @@ Si solo se pone un asterisco lo resalta en *cursiva*
 ![](https://github.com/paulamartinezperez/Mecatronica-2021-2022/blob/main/1024px-Logo_URJC.svg.png)
 
 Hoy vamos a usar el programa [Inkscape](https://inkscape.org/es/)
+
+
+´´´
+esto si tiene espacios      hola
+instrucciones
+     instrucción 1
+     instrucción 2
+´´´
