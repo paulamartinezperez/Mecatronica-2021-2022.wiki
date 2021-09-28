@@ -38,9 +38,14 @@ Si solo se pone un asterisco lo resalta en *cursiva*
 Hoy vamos a usar el programa [Inkscape](https://inkscape.org/es/)
 
 
-´´´
+```
 esto si tiene espacios      hola
 instrucciones
      instrucción 1
      instrucción 2
-´´´
+```
+
+```python
+def hola(a):
+   print("HOLA")
+```
