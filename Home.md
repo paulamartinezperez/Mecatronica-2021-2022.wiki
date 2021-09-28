@@ -16,3 +16,14 @@ Tambien saltas de linea si dejas dos espacios de blanco al final
 esto estará en otra linea
 
 hay muchos espacios          y    entre las   palabras    tambien ,     pero el los quitaa    
+
+Lista de tareas a realizar
+* tarea 1
+* tarea 2
+* tarea la que sea 
+
+
+Esta es una lista enumerada
+1. tarea 1
+2. tarea 2
+3. tarea la que sea
