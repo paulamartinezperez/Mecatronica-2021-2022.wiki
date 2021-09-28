@@ -11,3 +11,6 @@ asi no es salto de linea
 
 
 asi si es salto de linea
+
+Tambien saltas de linea si dejas dos espacios de blanco al final  
+esto estará en otra linea
