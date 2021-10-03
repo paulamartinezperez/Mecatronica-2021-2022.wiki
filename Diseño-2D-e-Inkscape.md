@@ -6,3 +6,4 @@
 
 ### Resultado
 ![](https://github.com/paulamartinezperez/Mecatronica-2021-2022/blob/main/images/reto1_mecatronica.png)
+[fichero svg](https://github.com/paulamartinezperez/Mecatronica-2021-2022/blob/main/inkscape/reto1_cabeza_robot.svg)
