@@ -1,3 +1,2 @@
-Pagina principal
-
-[sesión 1](https://github.com/paulamartinezperez/Mecatronica-2021-2022/wiki)
+### INDICE 
+[Intro Wiki y Markdown](https://github.com/paulamartinezperez/Mecatronica-2021-2022/wiki/Introducci%C3%B3n-Wiki-y-Markdown)
