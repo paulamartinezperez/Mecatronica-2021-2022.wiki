@@ -27,3 +27,7 @@ enlace para descargar el [fichero svg](https://github.com/paulamartinezperez/Mec
 ### Resultado
 ![](https://github.com/paulamartinezperez/Mecatronica-2021-2022/blob/main/images/reto4_cadena_cinematica.png)  
 enlace para descargar el [fichero svg](https://github.com/paulamartinezperez/Mecatronica-2021-2022/blob/main/inkscape/reto4_eslabon_cadena.svg)
+# Reto 5: Peper
+### Resultado
+![](https://github.com/paulamartinezperez/Mecatronica-2021-2022/blob/main/images/peper_mecatronica.png)  
+enlace para descargar el [fichero svg](https://github.com/paulamartinezperez/Mecatronica-2021-2022/blob/main/inkscape/reto5_peper_mecatronica.svg)
